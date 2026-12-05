@@ -40,7 +40,7 @@ This end-to-end regression automation project validates the core business flows 
 <img width="947" height="433" alt="Screenshot 2026-12-05 111522" src="https://github.com/user-attachments/assets/d0f94e6d-0be6-4e3b-86b1-f8f58f4779c6" />
 
 ## GitHub Action Test Report image
-<img width="941" height="456" alt="Screenshot 2026-12-05 130337" src="https://github.com/user-attachments/assets/8f5b2a78-8686-4dd2-95cb-7bb0048cce5e" />
+<img width="947" height="433" alt="Screenshot 2026-12-05 130337" src="https://github.com/user-attachments/assets/8f5b2a78-8686-4dd2-95cb-7bb0048cce5e" />
 
 
 ## 💻 Local Execution Steps
