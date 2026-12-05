@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TestRannerPage.LoginTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-04T14:21:10" hostname="DESKTOP-RO5CKFV" time="41.884">
+  <properties/>
+  <testcase name="LoginValidCredential" classname="TestRannerPage.LoginTest" time="7.304"/>
+  <testcase name="InvalidCredential" classname="TestRannerPage.LoginTest" time="7.559"/>
+  <testcase name="LockedOutUserLogin" classname="TestRannerPage.LoginTest" time="7.575"/>
+  <testcase name="BlankUsername" classname="TestRannerPage.LoginTest" time="7.541"/>
+  <testcase name="BlankPassword" classname="TestRannerPage.LoginTest" time="7.578"/>
+  <system-out><![CDATA[]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\01_LoginPage_20261204_202110.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\02_HomePage_20261204_202116.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\03_InvalidLoginError_20261204_202124.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\04_LockedUserError_20261204_202133.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\05_BlankUserError_20261204_202141.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\6_BlankPassError_20261204_202150.png
+]]></system-out>
+  <system-err><![CDATA[Dec 04, 2026 8:21:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:21:09 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:21:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:21:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:21:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:21:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:21:35 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:21:35 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:21:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:21:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>

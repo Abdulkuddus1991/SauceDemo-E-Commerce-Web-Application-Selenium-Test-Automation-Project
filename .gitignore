@@ -1,0 +1,15 @@
+# Folders: screenshots & test reports
+screen/
+reports/
+
+# OR if your folder names are exactly these:
+Screen/
+Report/
+
+# Also ignore all common report/screenshot file types
+*.log
+*.html
+*.png
+*.jpg
+*.jpeg
+*.pdf

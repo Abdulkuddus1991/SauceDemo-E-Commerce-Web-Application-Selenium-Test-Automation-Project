@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TestRannerPage.ProductSortingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-04T14:21:53" hostname="DESKTOP-RO5CKFV" time="40.186">
+  <properties/>
+  <testcase name="Sorting1" classname="TestRannerPage.ProductSortingTest" time="9.231"/>
+  <testcase name="Sorting2" classname="TestRannerPage.ProductSortingTest" time="9.27"/>
+  <testcase name="Sorting3" classname="TestRannerPage.ProductSortingTest" time="9.273"/>
+  <testcase name="Sorting4" classname="TestRannerPage.ProductSortingTest" time="9.275"/>
+  <system-out><![CDATA[]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\01_Sorted_high to low)_20261204_202201.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\02_Sorted_low to high)_20261204_202211.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\03_Sorted_Z to A)_20261204_202221.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\04_Sorted_Z to Z)_20261204_202232.png
+]]></system-out>
+  <system-err><![CDATA[Dec 04, 2026 8:21:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:21:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:22:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:22:02 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:22:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:22:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:22:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:22:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>

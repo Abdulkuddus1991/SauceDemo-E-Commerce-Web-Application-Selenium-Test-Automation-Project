@@ -1,0 +1,58 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Selenium
+    implementation("org.seleniumhq.selenium:selenium-java:4.15.0")
+
+    //  REQUIRED for PageFactory — THIS WAS MISSING!
+    implementation("org.seleniumhq.selenium:selenium-support:4.15.0")
+
+    testImplementation("org.testng:testng:7.7.1")
+
+     // Take screen shorts and file handling
+    implementation("commons-io:commons-io:2.21.0")
+
+    //Extend report Generator
+    implementation("com.aventstack:extentreports:5.1.1")
+
+    //  Add this to remove SLF4J warnings
+    implementation("org.slf4j:slf4j-simple:2.0.16")
+
+}
+//Run for single test from TestNg
+/*test {
+    useTestNG()
+    testLogging {
+        events 'PASSED', 'FAILED', 'SKIPPED'
+    }
+
+ */
+// test Run for suite level
+
+test {
+    useTestNG() {
+        if (project.hasProperty('suite')) {
+            suites "src/test/resources/" + project.suite
+        } else {
+            suites "src/test/resources/regression.xml"
+        }
+    }
+
+    scanForTestClasses = false
+    testLogging {
+        events "PASSED", "FAILED", "SKIPPED"
+    }
+}
+
+
+
+

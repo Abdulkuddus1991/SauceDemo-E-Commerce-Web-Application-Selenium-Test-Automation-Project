@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo end to end Regression suite" verbose="2">
+
+    <parameter name="suiteName" value="Regression_Test"/>
+    <!--  LISTENER — HERE IS WHERE YOU PUT IT -->
+    <listeners>
+        <listener class-name="Utility_resource.SummaryListener" />
+    </listeners>
+
+    <test name="SauceDemo Login Logout Regression Test" enabled="true">
+        <classes>
+            <class name="TestRannerPage.Login_LogoutTest"/>
+        </classes>
+    </test>
+
+    <listeners>
+        <listener class-name="Utility_resource.SummaryListener" />
+    </listeners>
+    <test name="SauceDemo Login Regression Test" enabled="true">
+
+        <classes>
+
+            <class name="TestRannerPage.LoginTest"/>
+        </classes>
+    </test>
+    <listeners>
+        <listener class-name="Utility_resource.SummaryListener" />
+    </listeners>
+    <test name="Product sorting Regression Test" enabled="true">
+        <classes>
+            <class name="TestRannerPage.ProductSortingTest"/>
+        </classes>
+    </test>
+    <listeners>
+        <listener class-name="Utility_resource.SummaryListener" />
+    </listeners>
+    <test name="Add to cart Regression Test" enabled="true">
+        <classes>
+            <class name="TestRannerPage.AddToCartTest1"/>
+        </classes>
+    </test>
+    <listeners>
+        <listener class-name="Utility_resource.SummaryListener" />
+    </listeners>
+    <test name="Check out and orderCompletion Regression Test" enabled="true">
+        <classes>
+            <class name="TestRannerPage.OrderCompleteTest"/>
+        </classes>
+    </test>
+</suite>
+

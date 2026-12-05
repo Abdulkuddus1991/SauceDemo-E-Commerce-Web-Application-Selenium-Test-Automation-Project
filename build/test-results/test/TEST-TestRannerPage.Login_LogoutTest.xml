@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TestRannerPage.Login_LogoutTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-04T14:20:42" hostname="DESKTOP-RO5CKFV" time="26.473">
+  <properties/>
+  <testcase name="verifyPageTitleAfterLogin" classname="TestRannerPage.Login_LogoutTest" time="9.681"/>
+  <testcase name="verifyPageLogoAfterLogout" classname="TestRannerPage.Login_LogoutTest" time="14.651"/>
+  <system-out><![CDATA[]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\PageTitle_Visible_20261204_202045.png
+]]>&#x1f4f8;<![CDATA[ Screenshot saved: F:\projava\Automation\screenshots\ login PageLogo_Verified_20261204_202102.png
+]]></system-out>
+  <system-err><![CDATA[Dec 04, 2026 8:20:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:20:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 04, 2026 8:20:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 04, 2026 8:20:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.108. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>
