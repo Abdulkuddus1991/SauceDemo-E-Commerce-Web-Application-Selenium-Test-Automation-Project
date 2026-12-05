@@ -42,9 +42,8 @@ This end-to-end regression automation project validates the core business flows 
 ## GitHub Action Test Report image
 <img width="847" height="333" alt="Screenshot 2026-12-05 130337" src="https://github.com/user-attachments/assets/8f5b2a78-8686-4dd2-95cb-7bb0048cce5e" />
 
-##  Test Video Link
-
-
+## 🎬 Test Video Link
+[Google Drive — Test Video Folder](https://drive.google.com/drive/folders/1KV_Ay2mobip1dETmZ2VoP-05galETDX5?usp=drive_link)
 
 ## 💻 Local Execution Steps
 
