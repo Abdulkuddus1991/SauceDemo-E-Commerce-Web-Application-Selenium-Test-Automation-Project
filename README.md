@@ -39,5 +39,5 @@ This end-to-end regression automation project validates the core business flows 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Abdulkuddus1991/SauceDemo-E-Commerce-Selenium-Automation.git
+git clone [https://github.com/Abdulkuddus1991/SauceDemo-E-Commerce-Selenium-Automation](https://github.com/Abdulkuddus1991/SauceDemo-E-Commerce-Web-Application-Selenium-Test-Automation-Project).git
 cd SauceDemo-E-Commerce-Selenium-Automation
