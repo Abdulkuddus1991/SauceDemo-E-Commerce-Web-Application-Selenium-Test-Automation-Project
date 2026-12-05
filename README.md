@@ -41,6 +41,4 @@ This end-to-end regression automation project validates the core business flows 
 ```bash
 git clone (https://github.com/Abdulkuddus1991/SauceDemo-E-Commerce-Web-Application-Selenium-Test-Automation-Project).git
 cd SauceDemo-E-Commerce-Selenium-Automation
-##Test Report image
-<img width="947" height="433" alt="Screenshot 2026-12-05 111336" src="https://github.com/user-attachments/assets/34ce9f2c-33e7-421f-a925-7fe963d2bb80" />
 
