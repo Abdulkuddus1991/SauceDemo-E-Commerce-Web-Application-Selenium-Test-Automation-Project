@@ -1,0 +1,43 @@
+# SauceDemo E-Commerce Web Application Selenium Test Automation Project
+
+## 📋 Project Overview
+
+This end-to-end regression automation project validates the core business flows of the SauceDemo e-commerce demo website. The suite includes 20 automated test cases covering user login, product sorting, product search, add-to-cart, checkout and order completion, with CI/CD configured through GitHub Actions.
+
+## 🔗 Test Environment
+- **Base URL:** [https://www.saucedemo.com](https://www.saucedemo.com)
+- **Test Credentials:**
+  - Usernames: `standard_user` | `locked_out_user` | `problem_user` | `performance_glitch_user` | `error_user` | `visual_user`
+  - Password (all users): `secret_sauce`
+
+## 🛠️ Technologies Used
+- **Language:** Java
+- **Automation:** Selenium WebDriver
+- **Test Framework:** TestNG
+- **Build Tool:** Gradle
+- **CI/CD:** [GitHub Actions](https://github.com/features/actions)
+- **Reporting:** Extent Report
+- **Features:** Automatic failure screenshot capture
+
+## ✅ Test Scope
+1. User Login
+2. Product Sorting
+3. Product Search
+4. Add Product to Cart
+5. Checkout Process
+6. Order Completion
+
+## 🔄 Test Workflow
+1. Launch browser
+2. Navigate to SauceDemo website
+3. Execute the complete regression suite of **20 test cases**
+4. Automatically capture screenshots for failed test cases
+5. Generate Extent HTML test report
+6. GitHub Actions automatically runs the test suite on every new code push
+
+## 💻 Local Execution Steps
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Abdulkuddus1991/SauceDemo-E-Commerce-Selenium-Automation.git
+cd SauceDemo-E-Commerce-Selenium-Automation
