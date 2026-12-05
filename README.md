@@ -35,6 +35,10 @@ This end-to-end regression automation project validates the core business flows 
 5. Generate Extent HTML test report
 6. GitHub Actions automatically runs the test suite on every new code push
 
+##Test Report image
+<img width="947" height="433" alt="Screenshot 2026-12-05 111336" src="https://github.com/user-attachments/assets/34ce9f2c-33e7-421f-a925-7fe963d2bb80" />
+
+
 ## 💻 Local Execution Steps
 
 ### 1. Clone the repository
