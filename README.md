@@ -44,6 +44,8 @@ This end-to-end regression automation project validates the core business flows 
 
 ## Test Execution video
 
+https://github.com/user-attachments/assets/95252fd0-84ff-40e9-8d71-8bcd3137a6a6
+
 ## 💻 Local Execution Steps
 
 ### 1. Clone the repository
